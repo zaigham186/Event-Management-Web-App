@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Horizon — Manage Your Events</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Event Horizon</span>
+      </div>
+      <p class="header-tagline">Your events, perfectly in orbit.</p>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-wrapper">
+
+    <!-- ADD EVENT FORM -->
+    <section class="form-section">
+      <h2 class="section-title">Add New Event</h2>
+
+      <div id="form-warning" class="warning-box hidden">
+        ⚠ Please fill in all fields before adding an event.
+      </div>
+
+      <form id="event-form" class="event-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="event-name">Event Name</label>
+            <input type="text" id="event-name" placeholder="e.g. Product Launch 2025" />
+          </div>
+          <div class="form-group">
+            <label for="event-date">Event Date</label>
+            <input type="date" id="event-date" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="event-desc">Event Description</label>
+          <textarea id="event-desc" rows="3" placeholder="Brief description of the event..."></textarea>
+        </div>
+        <button type="submit" class="btn-add">+ Add Event</button>
+      </form>
+    </section>
+
+    <!-- SEARCH + EVENT LIST -->
+    <section class="events-section">
+      <div class="events-header">
+        <h2 class="section-title">Upcoming Events</h2>
+        <div class="search-wrapper">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="search-input" placeholder="Search by name or date…" />
+        </div>
+      </div>
+
+      <div id="events-container" class="events-grid">
+        <!-- JS renders event cards here -->
+      </div>
+
+      <p id="no-events-msg" class="no-events hidden">No events found. Try a different search or add one above.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>Built by <strong>Zaigham</strong> &mdash; <span id="footer-year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
